@@ -63,6 +63,6 @@
     "node-fetch": "^2.7.0",
     "openai": "^4.67.0",
     "screenshot-desktop": "^1.15.0",
-    "ws": "^8.18.0"
+    "ws": "^8.20.1"
   }
 }
